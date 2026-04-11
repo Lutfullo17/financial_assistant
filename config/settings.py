@@ -30,6 +30,8 @@ INSTALLED_APPS = [
     'planner',
     'reminders',
     'transactions',
+    'rest_framework',
+    'drf_yasg',
 ]
 
 MIDDLEWARE = [
